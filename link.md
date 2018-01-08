@@ -1,1 +1,1 @@
-this is the new page with an [internal link](internal link).
+this is the new page with an [internal link](internal_link).
