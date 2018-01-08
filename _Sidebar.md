@@ -1,1 +1,1 @@
-@toc
+This is a side bar.
