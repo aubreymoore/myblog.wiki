@@ -1,0 +1,1 @@
+this is the new page with an [internal link].
