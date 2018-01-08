@@ -1,1 +1,1 @@
-[[2018-JAN-08: Numpad for entering integers on a touch screen]]
+[[2018-01-08: Numpad for entering integers on a touch screen]]
